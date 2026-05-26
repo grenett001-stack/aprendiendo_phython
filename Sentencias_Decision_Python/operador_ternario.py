@@ -1,0 +1,6 @@
+print(f"O*** Operador ternario ***")
+
+edad = int(input("Ingresa tu edad: "))
+
+es_adulto = "si" if edad >= 18 else "no"
+print(f"Es un adulto : {es_adulto}")
